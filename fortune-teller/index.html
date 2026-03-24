@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔮 每日神秘占卜 🔮</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔮 每日神秘占卜 🔮</h1>
+            <p>閉上眼睛，深呼吸，誠心默念你的問題，<br>點擊下方水晶球，揭曉你今日的專屬運勢！</p>
+        </header>
+
+        <main>
+            <div id="fortune-trigger" class="trigger-area">
+                <div class="crystal-ball" title="也可以點擊水晶球喔！">
+                    <div class="glow"></div>
+                    <div class="sparkles">✨</div>
+                </div>
+                <button id="draw-btn" class="draw-btn">開始占卜</button>
+            </div>
+
+            <div id="result-area" class="result-area hidden">
+                <h2 id="result-title" class="result-title">大吉</h2>
+                
+                <div class="result-cards">
+                    <div class="card">
+                        <h3>💼 工作</h3>
+                        <p id="result-work">事業如日中天，升職加薪指日可待！</p>
+                    </div>
+                    <div class="card">
+                        <h3>📚 學業</h3>
+                        <p id="result-study">過目不忘，考試如有神助，輕鬆過關。</p>
+                    </div>
+                    <div class="card">
+                        <h3>❤️ 愛情</h3>
+                        <p id="result-love">桃花朵朵開，命中注定的那個人即將出現。</p>
+                    </div>
+                    <div class="card">
+                        <h3>💰 金錢</h3>
+                        <p id="result-wealth">財星高照，投資理財順風順水。</p>
+                    </div>
+                </div>
+                
+                <div class="conclusion-box">
+                    <p id="result-conclusion" class="conclusion">🌟 幸運女神正在對你微笑，大膽去做吧！</p>
+                </div>
+
+                <button id="redraw-btn" class="draw-btn outline">再占卜一次</button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026 靜態運勢占卜網站. 娛樂用途，僅供參考。</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
